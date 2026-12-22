@@ -1,7 +1,7 @@
 import { CONTACTO } from '../orenza/navegar.js'
 // Textos legales de la web (Ley 1581 de 2012 y Decreto 1377 de 2013). Un cambio en para qué se usan los datos pide
 // una autorización nueva: subir FECHA aquí y VERSION en consentimiento.js si cambian las cookies.
-export const FECHA = '21 de diciembre de 2026'
+export const FECHA = '22 de diciembre de 2026'
 const TEL = '+57 316 722 4507', MAIL = [CONTACTO.correo, `mailto:${CONTACTO.correo}`]
 // Cada sección: [título, ...bloques]. Bloque: texto, { l: lista } o { t: tabla }. Enlace dentro de un texto: ['texto', [nombre, href], 'texto']
 export const LEGALES = {
