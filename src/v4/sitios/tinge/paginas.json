@@ -3076,9 +3076,10 @@
      ]
     ],
     "capas": {
-     "fondo": "/tinge/soluciones/grandes-reto-v3.jpg",
+     "fondo": "/tinge/soluciones/grandes-reto-v6.jpg",
      "arriba": "Better",
-     "abajo": "scale."
+     "abajo": "scale.",
+     "tamB": "12.4cqw"
     },
     "ico0": 0
    },
@@ -3213,7 +3214,7 @@
       "Pedidos, aprobaciones y reportes ordenados, con acuerdo de servicio y confidencialidad."
      ]
     ],
-    "img": "/tinge/soluciones/grandes-modelo-v3.jpg",
+    "img": "/tinge/soluciones/grandes-modelo-v5.jpg",
     "ico0": 4
    },
    {
