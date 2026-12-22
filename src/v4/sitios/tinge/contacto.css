@@ -1,0 +1,11 @@
+.ss-demo-raiz { min-height: 0; background: none; }
+.ss-demo__trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.ss-demo__g .ss-demo__todo { grid-column: 1 / -1; }
+.so .ss-demo__g textarea { min-height: 96px; resize: vertical; border-radius: 20px; border: 1px solid rgba(251, 255, 238, .3); background: transparent; padding: 14px 24px; font: 400 16px/1.45 'Geist', Inter, sans-serif; letter-spacing: 0; text-transform: none; color: #FBFFEE; }
+.so .ss-demo__ok { text-align: center; font-size: 18px; color: rgba(251, 255, 238, .75); }
+.so .ss-demo__pie--ok { justify-content: center; }
+.ss.so .ss-demo__c .ss-demo__error, .ss.so .ss-demo__error { margin: 16px 0 0; font-size: 15px; line-height: 1.45; color: #FFB3A7; }
+.so .ss-demo__error a { color: inherit; text-decoration: underline; }
+.so .ss-demo__pie .ss-btn[disabled] { opacity: .6; cursor: default; }
+@media (max-width: 1100px) { .ss-demo__g .ss-demo__todo { grid-column: auto; } }
+@media (max-width: 760px) { .ss.so .ss-demo__pie .ss-btn { scroll-margin-bottom: 40px; } .so .ss-demo__g textarea { min-height: 76px; } }

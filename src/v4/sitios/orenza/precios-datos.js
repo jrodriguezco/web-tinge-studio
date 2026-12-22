@@ -50,11 +50,7 @@ export const PAISES = {
 // Códigos para el enlace del correo (?r=...). No dicen el país a simple vista
 // para que nadie lo cambie a mano y compare. Se leen una vez y se guardan en
 // la sesión; la URL queda limpia.
-export const CODIGOS_ENLACE = {
-  a7q2: 'co',
-  r3kd: 'mx',
-  v9tp: 'us',
-}
+export { CODIGOS_ENLACE } from './codigos-enlace.js'
 
 // cop: valor en pesos del plan. usd: valor que el plan ya da en dólares
 // (se muestra igual en todos los países).

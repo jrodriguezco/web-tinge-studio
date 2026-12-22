@@ -1,18 +1,25 @@
-// Web de TINGE (v4, 14-dic-2026): las páginas que se diseñaron en el laboratorio (laboratorio-web, #/tinge-*),
-// pasadas tal cual. Rutas con # como en el laboratorio: #/ (inicio), #/tinge-casos, #/tinge-caso/<slug>,
-// #/tinge-precios. Las rutas viejas (/proyectos, /proyecto/:slug, /precios, /contact) las redirige public/_redirects.
-import { useEffect, useState } from 'react'
+// Web de TINGE (21-dic-2026). Rutas con #: #/ (portada) y #/<página> (servicios, soluciones, proyectos y caso-<slug>);
+// las páginas están en sitios/tinge/paginas.json. Las rutas de antes siguen sirviendo: ver ALIAS y public/_redirects.
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { ScrollTrigger, lenis } from './lab/scroll.js'
-import InicioOrenza from './sitios/orenza/Inicio.jsx'
-import CasosTinge from './sitios/orenza/Casos.jsx'
-import PreciosTinge from './sitios/orenza/Precios.jsx'
-import CasoTinge from './sitios/orenza/Caso.jsx'
+import Tinge, { existe } from './sitios/tinge/Tinge.jsx'
+import Contacto from './sitios/tinge/Contacto.jsx'
+import { CODIGOS_ENLACE } from './sitios/orenza/codigos-enlace.js'
 import { medirPagina, medirCaso, medirPrecios, medirContacto } from './medicion.js'
 import './base.css'
 
-const Inicio = () => <InicioOrenza tema="tinge" final />
-const RUTAS = { '': Inicio, 'tinge-final': Inicio, 'tinge-casos': CasosTinge, 'tinge-precios': PreciosTinge }
+const PreciosTinge = lazy(() => import('./sitios/orenza/Precios.jsx'))
+const ALIAS = { 'tinge-final': '', 'tinge-casos': 'proyectos', contacto: '' }
 const leer = () => location.hash.replace(/^#\/?/, '')
+
+// Los precios no se muestran en la web. Solo los ve quien llega con el código de su enlace personal (?r=…).
+function conCodigo() {
+  const enHash = new URLSearchParams(location.hash.split('?')[1] || '').get('r')
+  let guardado = null
+  try { guardado = sessionStorage.getItem('tinge-precios-r') } catch { /* sin sesión */ }
+  if (enHash && Object.hasOwn(CODIGOS_ENLACE, enHash)) { try { sessionStorage.setItem('tinge-precios-r', enHash) } catch { /* sin sesión */ } return true }
+  return !!guardado && Object.hasOwn(CODIGOS_ENLACE, guardado)
+}
 
 // Clics de contacto (WhatsApp, correo, agenda) para GA4 y Meta, con los mismos nombres de la web anterior
 function canalDe(href) {
@@ -20,6 +27,14 @@ function canalDe(href) {
   if (href.startsWith('mailto:')) return 'correo'
   if (/calendar\.app\.google|calendly/.test(href)) return 'agenda'
   return null
+}
+
+function resolver(ruta) {
+  const limpia = ruta.split('?')[0].replace(/\/$/, '')
+  if (limpia === 'tinge-precios' || limpia === 'precios') return conCodigo() ? 'tinge-precios' : 'como-trabajamos'
+  if (limpia.startsWith('tinge-caso/')) { const c = `caso-${limpia.split('/')[1]}`; return existe(c) ? c : 'proyectos' }
+  const slug = ALIAS[limpia] ?? limpia
+  return existe(slug) ? slug : ''
 }
 
 export default function App() {
@@ -32,13 +47,16 @@ export default function App() {
     medirPagina()
     return () => { window.removeEventListener('hashchange', f); document.removeEventListener('click', clic, true) }
   }, [])
-  const limpia = ruta.split('?')[0]
+  const slug = resolver(ruta)
   useEffect(() => {
     lenis.scrollTo(0, { immediate: true }); requestAnimationFrame(() => ScrollTrigger.refresh())
-    if (limpia.startsWith('tinge-caso/')) medirCaso(limpia.split('/')[1])
-    if (limpia === 'tinge-precios') medirPrecios('co')
-  }, [limpia])
-  if (limpia.startsWith('tinge-caso/')) return <CasoTinge key={limpia} slug={limpia.split('/')[1]} />
-  const Pagina = RUTAS[limpia] || Inicio
-  return <Pagina key={limpia} />
+    if (slug.startsWith('caso-')) medirCaso(slug.slice(5))
+    if (slug === 'tinge-precios') medirPrecios('co')
+  }, [slug])
+  return (
+    <>
+      {slug === 'tinge-precios' ? <Suspense fallback={null}><PreciosTinge /></Suspense> : <Tinge key={slug} slug={slug} />}
+      <Contacto />
+    </>
+  )
 }

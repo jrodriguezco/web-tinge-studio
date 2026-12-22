@@ -7,6 +7,7 @@ import './orenza.css'
 import './mezcla-tinge.css'
 import { BotonMezcla, TableroMezcla, FondoMezcla, MenuMezcla } from './Mezcla.jsx'
 import { Desenfoque } from '../bungee/Inicio.jsx'
+import { Suscripcion } from '../tinge/Contacto.jsx'
 import { DESTINOS, MENU, SECCION_MENU, CONTACTO, ir, enlace, anclaPendiente } from './navegar.js'
 import PortadaOvalo from './PortadaOvalo.jsx'
 import ServiciosApilados from './ServiciosApilados.jsx'
@@ -76,7 +77,7 @@ function Nav() {
       {useContext(Mezcla) ? <MenuMezcla modo={useContext(Mezcla).menu} items={MENU} activa={menuActivo} hrefs={MENU.map((t) => enlace(...DESTINOS[t]).href)} onElegir={(t, i) => { elegirMenu(i); ir(...DESTINOS[t]) }} /> : <nav className="or-nav__tabs">
         {['Home', 'About', 'Services', 'Work', 'Insights', 'Contact'].map((t, i) => <a key={t} href="#/orenza" className={i === activa ? 'is-activa' : ''} onClick={(e) => { e.preventDefault(); setActiva(i) }}>{t}</a>)}
       </nav>}
-      <div className="or-nav__der"><Boton ruta="tinge-final" ancla="contacto">{useContext(Mezcla) ? 'Hablemos' : 'Start a project'}</Boton></div>
+      <div className="or-nav__der"><Boton ruta="contacto">{useContext(Mezcla) ? 'Hablemos' : 'Start a project'}</Boton></div>
     </header>
   )
 }
@@ -472,7 +473,7 @@ function Pie() {
       <div className="or-pie__card">
         <div className="or-pie__paneles">
           {(mz ? [['PROYECTOS', 'Casos reales: el problema, el criterio y la solución.'], ['CONTACTO', '¿Algo podría funcionar mejor? Cuéntanos qué necesitas resolver.']] : [['WORK', 'A selection of identities, digital experiences, and creative projects.'], ['CONTACT', 'Have a project in mind? Tell us what you’re building.']]).map(([t, d]) => (
-            <a key={t} {...(mz ? (t === 'PROYECTOS' ? enlace('tinge-casos') : enlace('tinge-final', 'contacto')) : { href: '#/orenza' })} className="or-pie__panel"><h3>{t}</h3><div><p>{d}</p><span className="or-chip"><span /></span></div></a>
+            <a key={t} {...(mz ? (t === 'PROYECTOS' ? enlace('proyectos') : enlace('contacto')) : { href: '#/orenza' })} className="or-pie__panel"><h3>{t}</h3><div><p>{d}</p><span className="or-chip"><span /></span></div></a>
           ))}
         </div>
         <div className="or-pie__main">
@@ -480,7 +481,7 @@ function Pie() {
           <div className="or-pie__cols">
             <div><p className="or-mono or-gris1">{tx('EXPLORA', 'EXPLORE')}</p>{(mz ? ['Nosotros', 'Proyectos', 'Servicios', 'Precios', 'Contacto'] : ['Work', 'Services', 'About', 'Insights', 'Contact']).map((l) => <a key={l} {...(mz ? enlace(...DESTINOS[l]) : { href: '#/orenza' })}>{l}</a>)}</div>
             <div><p className="or-mono or-gris1">{tx('REDES', 'SOCIAL')}</p>{(mz ? [['Instagram', CONTACTO.instagram], ['LinkedIn', CONTACTO.linkedin], ['WhatsApp', CONTACTO.whatsapp]] : [['Instagram'], ['Behance'], ['Dribbble'], ['LinkedIn']]).map(([l, u]) => <a key={l} href={u || '#/orenza'} target={u ? '_blank' : undefined} rel={u ? 'noreferrer' : undefined}>{l}</a>)}</div>
-            <div id="ideas" className="or-pie__contacto"><p className="or-mono or-gris1">{tx('CONTACTO', 'CONTACT')}</p><a className="or-pie__mail" href={mz ? `mailto:${CONTACTO.correo}` : '#/orenza'}>{tx(CONTACTO.correo, 'hello@lorem.studio')}</a><p className="or-mono or-gris1">{tx('IDEAS', 'NEWSLETTER')}</p><p className="or-gris1 or-pie__chico">{tx('Ideas para hacer mejor las cosas, de vez en cuando.', 'Get occasional thoughts, projects, and creative inspiration.')}</p><form onSubmit={(e) => { e.preventDefault(); e.currentTarget.dataset.ok = '1'; e.currentTarget.querySelector('button').textContent = '¡LISTO! TE ESCRIBIREMOS' }}><input type="email" required placeholder={tx('Tu correo', 'Your email address')} aria-label="Tu correo" /><button type="submit"><span className="or-btn__punto" />{tx('SUSCRIBIRME', 'SUBSCRIBE')}</button></form></div>
+            <div id="ideas" className="or-pie__contacto"><p className="or-mono or-gris1">{tx('CONTACTO', 'CONTACT')}</p><a className="or-pie__mail" href={mz ? `mailto:${CONTACTO.correo}` : '#/orenza'}>{tx(CONTACTO.correo, 'hello@lorem.studio')}</a><p className="or-mono or-gris1">{tx('IDEAS', 'NEWSLETTER')}</p><p className="or-gris1 or-pie__chico">{tx('Ideas para hacer mejor las cosas, de vez en cuando.', 'Get occasional thoughts, projects, and creative inspiration.')}</p><Suscripcion /></div>
           </div>
         </div>
         <div ref={legal} className="or-pie__legal or-gris1"><span>{tx('© 2026 TINGE. Better Business.', '© 2026 Lorem Studio. All rights reserved.')}</span><span>{tx('Privacidad\u00a0\u00a0\u00a0Términos', 'Privacy Policy\u00a0\u00a0\u00a0Terms & Conditions')}</span></div>

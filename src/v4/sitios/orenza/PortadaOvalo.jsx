@@ -13,7 +13,7 @@ import '../dhnn/01-portada/portada.css'
 //      recortada con el mismo clip-path del óvalo, como las letras del menú.
 //  · Texto: la frase de la web de TINGE (es.json › home.heroSubtitle), partida en dos lados.
 //  · Video: el de Warner que ya está en la web (enlace public/tinge-web → web-tinge-studio/public).
-const V = '/videos/warner-id-preview'
+const V = '/tinge/mosaico/warner', POSTER = '/videos/warner-id-preview'
 
 export default function PortadaOvalo({ corta = false }) {
   const r = { section: useRef(), card: useRef(), reel: useRef(), velo: useRef(), pill: useRef(), izq: useRef(), der: useRef(), tinta: useRef(), caps: useRef(), decor: useRef(), ondas: useRef() }
@@ -98,7 +98,7 @@ export default function PortadaOvalo({ corta = false }) {
         <canvas ref={r.ondas} data-lab="Ondas" className="hr__ondas" aria-hidden="true" />
         <div ref={r.reel} data-lab="Video (recorte)" className="hr__reel">
           <div className="hr__reel-inner">
-            <img className="hr__poster" src={`${V}.jpg`} alt="" />
+            <img className="hr__poster" src={`${POSTER}.jpg`} alt="" />
             <video src={`${V}.mp4`} muted loop autoPlay playsInline />
             <span ref={r.velo} data-lab="Velo" className="hr__overlay" />
           </div>

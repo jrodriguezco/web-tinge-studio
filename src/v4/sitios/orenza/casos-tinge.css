@@ -25,7 +25,7 @@
 .cs-card__media { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #0f0f12; }
 .cs-card__media video, .cs-card__media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1.2s cubic-bezier(.16,1,.3,1); }
 .cs-card:hover .cs-card__media video, .cs-card:hover .cs-card__media img { transform: scale(1.04); }
-.cs-card__ver { position: absolute; right: 16px; bottom: 16px; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 18px; border-radius: 999px; background: var(--neon-azul, #4141FF); color: #FBFFEE; font: 600 13px 'Geist', sans-serif; text-transform: uppercase; opacity: 0; transform: translateY(8px); transition: opacity .4s, transform .5s cubic-bezier(.16,1,.3,1); box-shadow: 0 6px 22px rgba(65,65,255,.35); }
+.cs-card__ver { position: absolute; right: 16px; bottom: 16px; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 18px; border-radius: 999px; background: var(--neon-azul, #4141FF); color: #FBFFEE; font: 600 13px 'Geist', sans-serif; text-transform: uppercase; opacity: 0; transform: translateY(8px); transition: opacity .4s, transform .5s cubic-bezier(.16,1,.3,1); box-shadow: none; }
 .cs-card:hover .cs-card__ver { opacity: 1; transform: none; }
 .cs-card__info { padding: 22px 26px 28px; }
 .cs-card__fila { display: flex; justify-content: space-between; align-items: center; margin: 0 0 14px; color: rgba(251,255,238,.4); font-size: 12px; }

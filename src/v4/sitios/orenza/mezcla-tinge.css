@@ -60,7 +60,7 @@
 
 /* 4 · plenty: degradado con los neones de TINGE que corre */
 /* Neón azul (estilo general de los botones): azul TINGE dominante con un toque de menta que corre */
-.mz--neon { color: #FBFFEE; border-radius: 999px; height: 46px; padding: 0 24px; font: 600 14px/1 'Geist', sans-serif; letter-spacing: -.005em; box-shadow: 0 6px 22px rgba(65,65,255,.35); }
+.mz--neon { color: #FBFFEE; border-radius: 999px; height: 46px; padding: 0 24px; font: 600 14px/1 'Geist', sans-serif; letter-spacing: -.005em; box-shadow: none; }
 .mz--neon .mz__fondo { background: var(--neon-azul); animation: mz-neon 16s linear infinite; }
 .mz--neon:hover .mz__fondo { animation-duration: 6s; }
 .mz--neon:active { transform: scale(.97); }
@@ -333,7 +333,7 @@
 .tm--tinge .tm__nav-btn { position: relative; background: transparent; color: #FBFFEE; font: 500 20px/1 'Geist', sans-serif; overflow: hidden; isolation: isolate; transition: transform .2s; }
 .tm--tinge .tm__nav-btn span { position: relative; z-index: 1; }
 .tm--tinge .tm__nav-btn::before { content: ''; position: absolute; inset: 0; border-radius: inherit; background: var(--neon-azul); animation: mz-neon 16s linear infinite; z-index: 0; }
-.tm--tinge .tm__nav-btn--neon { box-shadow: 0 6px 22px rgba(65,65,255,.35); }
+.tm--tinge .tm__nav-btn--neon { box-shadow: none; }
 .tm--tinge .tm__nav-btn--linea::before { padding: 1.5px; -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
 .tm--tinge .tm__nav-btn:active { transform: scale(.95); }
 .tm--tinge .tm__nav-btn:disabled, .tm--tinge .tm__nav-btn[aria-disabled="true"] { opacity: .35; }

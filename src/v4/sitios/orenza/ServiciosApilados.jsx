@@ -123,10 +123,10 @@ export default function ServiciosApilados() {
             </article>
           ))}
           <article ref={(el) => (cards.current[N] = el)} className="tm__item tm__cta">
-            <div className="tm__cta-media"><video src={`${W}/casos/story-vital.mp4`} poster={`${W}/casos/story-vital.jpg`} muted loop autoPlay playsInline /></div>
+            <div className="tm__cta-media"><video src={`${W}/tinge/mosaico/story-vital.mp4`} poster={`${W}/casos/story-vital.jpg`} muted loop autoPlay playsInline /></div>
             <span className="tm__cta-star tm__cta-aster">✳</span>
             <p className="tm__cta-title">¿Qué podría funcionar mejor en tu negocio?</p>
-            <a className="tm__cta-btn" {...enlace('tinge-final', 'contacto')}><span>Cuéntanos</span><i>→</i></a>
+            <a className="tm__cta-btn" {...enlace('contacto')}><span>Cuéntanos</span><i>→</i></a>
           </article>
         </div>
         <div className="tm__nav">
