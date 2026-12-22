@@ -24,6 +24,7 @@ export function guardarPermiso({ medicion, publicidad }) {
   enMemoria = p
   try { localStorage.setItem(LLAVE, JSON.stringify(p)) } catch { /* sin almacenamiento */ }
   const retira = antes && ((antes.medicion && !p.medicion) || (antes.publicidad && !p.publicidad))
+  if (retira && !p.medicion) window['ga-disable-G-S4Y605DSRM'] = true // que no salga un último aviso al recargar
   if (!p.medicion) borrarCookies((n) => /^_ga/.test(n))
   if (!p.publicidad) borrarCookies((n) => /^_fb[pc]$/.test(n))
   // Si retira un permiso, la página se recarga para que los programas que ya estaban cargados dejen de funcionar
