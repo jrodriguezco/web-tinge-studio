@@ -3,7 +3,9 @@ import { abrirContacto } from './contacto.js'
 import { Suscripcion } from './Contacto.jsx'
 import VideoVisto from './VideoVisto.jsx'
 import { anclaPendiente } from '../orenza/navegar.js'
+import { abrirCookies } from '../../consentimiento.js'
 import './base.css'
+import './legal.css'
 
 export const Marca = createContext(null)
 const P = {
@@ -307,6 +309,7 @@ export function Pie() {
       ))}</div>
       <div className="ss-pie__base">
         <div><img src={mk.logo} alt={mk.nombre} /><p>{mk.derechos}</p></div>
+        <nav aria-label="Legal"><a href="#/privacidad">Tratamiento de datos</a><a href="#/terminos">Términos</a><a href="#/cookies">Cookies</a><button type="button" onClick={abrirCookies}>Configurar cookies</button></nav>
       </div>
     </footer>
   )

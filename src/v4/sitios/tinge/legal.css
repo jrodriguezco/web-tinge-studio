@@ -1,0 +1,71 @@
+/* Páginas legales, aviso de cookies y casilla de autorización */
+.ss.so main.lg { padding: 176px 0 72px; }
+.lg { max-width: 1216px; margin: 0 auto; width: calc(100% - 2 * var(--lado)); display: grid; grid-template-columns: 280px minmax(0, 720px); justify-content: space-between; gap: 72px 48px; font-family: 'Geist', sans-serif; color: #FBFFEE; }
+.lg__cab { grid-column: 1 / -1; }
+.ss.so .lg h1 { font: 500 72px/1 'Geist', sans-serif; letter-spacing: -.045em; max-width: 14ch; text-wrap: balance; }
+.ss.so .lg__cab p { margin-top: 24px; font: 400 20px/1.45 'Geist', sans-serif; color: rgba(251, 255, 238, .75); max-width: 56ch; }
+.ss.so .lg__cab .lg__f { margin-top: 12px; font-size: 15px; color: rgba(251, 255, 238, .6); }
+.lg__cab .ss-btn { margin-top: 28px; }
+.lg__ind { position: sticky; top: 120px; align-self: start; display: flex; flex-direction: column; gap: 2px; }
+.lg__ind a { padding: 6px 0; font-size: 15px; line-height: 1.35; color: rgba(251, 255, 238, .6); }
+.lg__ind a:hover { color: #FBFFEE; }
+.lg__txt { display: flex; flex-direction: column; gap: 48px; }
+.ss.so .lg h2 { font: 500 26px/1.2 'Geist', sans-serif; letter-spacing: -.02em; margin-bottom: 14px; }
+.ss.so .lg__txt p, .lg__txt li { font: 400 17px/1.6 'Geist', sans-serif; color: rgba(251, 255, 238, .8); }
+.ss.so .lg__txt p + p, .ss.so .lg__txt ul + p, .lg__txt .lg-tabla { margin-top: 14px; }
+.lg__txt ul { margin: 12px 0 0; padding: 0 0 0 20px; list-style: disc; }
+.lg__txt li + li { margin-top: 8px; }
+.lg__txt li::marker { color: #CDAFFF; }
+.ss.so .lg__txt a, .ss.so .ck a { color: #FBFFEE; text-decoration: underline; text-underline-offset: 3px; }
+.lg-tabla table { width: 100%; border-collapse: collapse; }
+.lg-tabla th, .lg-tabla td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid rgba(251, 255, 238, .14); font: 400 15px/1.45 'Geist', sans-serif; color: rgba(251, 255, 238, .8); }
+.lg-tabla th { font-weight: 500; color: rgba(251, 255, 238, .6); }
+.lg-tabla td:first-child { color: #FBFFEE; width: 32%; overflow-wrap: anywhere; }
+.lg-tabla td:last-child { width: 24%; }
+
+.so .ss-pie__base nav button { padding: 0; border: 0; background: none; font: 400 14px 'Geist', sans-serif; color: inherit; }
+.so.ss .ss-pie--marca .ss-pie__base nav :is(a, button) { color: rgba(251, 255, 238, .6); }
+.so.ss .ss-pie--marca .ss-pie__base nav :is(a, button):hover { color: #FBFFEE; }
+
+.ss.so.ck-raiz { min-height: 0; position: fixed; z-index: 45; left: 24px; bottom: 24px; width: min(440px, calc(100vw - 32px)); background: none; overflow: visible; }
+.ck { padding: 24px; border-radius: 24px; background: #17171B; border: 1px solid rgba(251, 255, 238, .16); color: #FBFFEE; font-family: 'Geist', sans-serif; max-height: calc(100dvh - 32px); overflow-y: auto; outline: none; }
+.ss.so .ck__t { font: 500 20px/1.2 'Geist', sans-serif; letter-spacing: -.02em; }
+.ss.so .ck__p { margin-top: 8px; font: 400 15px/1.5 'Geist', sans-serif; color: rgba(251, 255, 238, .78); }
+.ck__op { display: flex; flex-direction: column; gap: 12px; margin-top: 16px; padding-top: 16px; border-top: 1px solid rgba(251, 255, 238, .14); }
+.ck__op label { display: flex; gap: 12px; align-items: flex-start; font: 400 14px/1.45 'Geist', sans-serif; color: rgba(251, 255, 238, .72); cursor: pointer; }
+.ck__op b { display: block; font-weight: 500; color: #FBFFEE; }
+.ck input[type=checkbox], .ss-demo__aut input { flex: none; width: 20px; height: 20px; margin: 1px 0 0; accent-color: #4141FF; color-scheme: dark; }
+.ck__b { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 18px; }
+.ss .ck__b button { height: 46px; border-radius: 999px; border: 0; background: #FBFFEE; color: #212126; font: 500 15px 'Geist', sans-serif; }
+.ss .ck__b button:hover { background: #fff; }
+.ss .ck__b .ck__s { grid-column: 1 / -1; height: 40px; background: none; color: #FBFFEE; text-decoration: underline; text-underline-offset: 3px; }
+.ss .ck__b .ck__s:hover { background: none; color: #CDAFFF; }
+.ck :is(button, a, input):focus-visible, .lg :is(a, button):focus-visible, .ss-pie__base nav :is(a, button):focus-visible { outline: 2px solid #CDAFFF; outline-offset: 3px; }
+
+.ss.so .ss-demo .ss-demo__aut { display: flex; flex-direction: row; gap: 12px; align-items: flex-start; margin-top: 18px; font: 400 14px/1.5 'Geist', sans-serif; letter-spacing: 0; text-transform: none; color: rgba(251, 255, 238, .78); cursor: pointer; }
+.ss.so .ss-demo .ss-demo__aut input { padding: 0; border-radius: 4px; }
+.ss-demo__aut a, .ss-pie__aut a { text-decoration: underline; text-underline-offset: 3px; }
+.ss.so .ss-pie__aut { margin-top: 12px; font: 400 13px/1.5 'Geist', sans-serif; color: rgba(251, 255, 238, .6); }
+
+@media (max-width: 1100px) {
+  .lg { grid-template-columns: 1fr; gap: 40px; }
+  .ss.so main.lg { padding: 128px 0 40px; }
+  .lg__ind { display: none; }
+}
+@media (max-width: 760px) {
+  .lg { width: calc(100% - 32px); }
+  .ss.so .lg h1 { font-size: 42px; letter-spacing: -.035em; }
+  .ss.so .lg__cab p { font-size: 18px; margin-top: 18px; }
+  .ss.so .lg h2 { font-size: 23px; }
+  .lg-tabla thead { display: none; }
+  .lg-tabla tr { display: block; padding: 14px 0; border-bottom: 1px solid rgba(251, 255, 238, .14); }
+  .lg-tabla td, .lg-tabla td:first-child, .lg-tabla td:last-child { display: block; width: auto; padding: 2px 0; border: 0; }
+  .lg-tabla td:last-child::before { content: attr(data-t) ': '; color: rgba(251, 255, 238, .6); }
+  .ss.so.ck-raiz { left: 16px; bottom: 16px; }
+  .ck { padding: 20px; }
+  .so.ss .ss-pie--marca .ss-pie__base nav { flex-wrap: wrap; gap: 4px 20px; }
+  .so .ss-pie__base nav :is(a, button) { padding: 8px 0 !important; }
+}
+.or-pie__leg { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.or-pie__leg :is(a, button) { font: inherit; color: inherit; background: none; border: 0; padding: 6px 0; cursor: pointer; text-decoration: none; }
+.or-pie__leg :is(a, button):hover { color: #FBFFEE; }

@@ -2,7 +2,7 @@
 //
 // GA4: propiedad «Tinge Studio» (cuenta 399869952, propiedad 543975566),
 //   flujo web «Pagina Tinge Studio» de https://tingestudio.co, revisada el
-//   10-dic-2026. La etiqueta base está en index.html y cuenta sola las vistas
+//   10-dic-2026. La etiqueta se carga aquí (ga4) y cuenta sola las vistas
 //   de página (carga y cambios de URL, medición mejorada). Aquí se mandan los
 //   demás eventos.
 // Meta: «Píxel web TINGE» (1472674947664510). La app manda el PageView de la
@@ -19,6 +19,8 @@
 //     canal: whatsapp | agenda | contacto | cotizar | correo
 //   formulario enviado generate_lead {origen} · Lead {content_name: origen}
 
+import { CAMBIO, permiso } from './consentimiento.js'
+
 export const GA4_ID = 'G-S4Y605DSRM'
 // «Píxel web TINGE», portafolio TINGE 2.0 (creado por Jonathan el 10-dic-2026).
 export const PIXEL_ID = '1472674947664510'
@@ -30,6 +32,19 @@ const MEDIR = typeof window !== 'undefined' &&
   /(^|\.)tingestudio\.co$|\.netlify\.app$/.test(window.location.hostname)
 
 let pixelListo = false
+let gaListo = false
+
+// GA4 (la etiqueta oficial de Google). Cuenta sola las vistas de página: carga y cambios de URL.
+function ga4() {
+  if (gaListo) return
+  gaListo = true
+  window.gtag('js', new Date())
+  window.gtag('config', GA4_ID)
+  const s = document.createElement('script')
+  s.async = true
+  s.src = `https://www.googletagmanager.com/gtag/js?id=${GA4_ID}`
+  document.head.appendChild(s)
+}
 
 function pixel() {
   if (pixelListo) return true
@@ -51,8 +66,10 @@ function enviar(ga, meta) {
     return
   }
   if (typeof window === 'undefined') return
-  if (ga && typeof window.gtag === 'function') window.gtag('event', ga[0], ga[1] || {})
-  if (pixel()) {
+  // Sin permiso de la persona no se carga ni se manda nada
+  const p = permiso()
+  if (p?.medicion && ga) { ga4(); window.gtag('event', ga[0], ga[1] || {}) }
+  if (p?.publicidad && pixel()) {
     if (meta[1]) window.fbq('track', meta[0], meta[1])
     else window.fbq('track', meta[0])
   }
@@ -60,8 +77,17 @@ function enviar(ga, meta) {
 
 // Vista de la primera página para Meta (una vez por carga). En GA4 la cuenta
 // la medición mejorada.
+let paginaMeta = false
 export function medirPagina() {
-  enviar(null, ['PageView'])
+  const ver = () => {
+    const p = permiso()
+    if (MEDIR && p?.medicion) ga4()
+    if (!MEDIR || (p?.publicidad && !paginaMeta)) { paginaMeta = true; enviar(null, ['PageView']) }
+  }
+  ver()
+  // Si acepta más tarde, se cuenta la página en la que está
+  window.addEventListener(CAMBIO, ver)
+  return () => window.removeEventListener(CAMBIO, ver)
 }
 
 export function medirCaso(caso) {

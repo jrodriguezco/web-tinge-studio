@@ -1,3 +1,4 @@
+import { abrirCookies } from '../../consentimiento.js'
 import { createContext, useContext, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { gsap, ScrollTrigger } from '../../lab/scroll.js'
 import { registrar } from '../../lab/registro.js'
@@ -484,7 +485,7 @@ function Pie() {
             <div id="ideas" className="or-pie__contacto"><p className="or-mono or-gris1">{tx('CONTACTO', 'CONTACT')}</p><a className="or-pie__mail" href={mz ? `mailto:${CONTACTO.correo}` : '#/orenza'}>{tx(CONTACTO.correo, 'hello@lorem.studio')}</a><p className="or-mono or-gris1">{tx('IDEAS', 'NEWSLETTER')}</p><p className="or-gris1 or-pie__chico">{tx('Ideas para hacer mejor las cosas, de vez en cuando.', 'Get occasional thoughts, projects, and creative inspiration.')}</p><Suscripcion /></div>
           </div>
         </div>
-        <div ref={legal} className="or-pie__legal or-gris1"><span>{tx('© 2026 TINGE. Better Business.', '© 2026 Lorem Studio. All rights reserved.')}</span><span>{tx('Privacidad\u00a0\u00a0\u00a0Términos', 'Privacy Policy\u00a0\u00a0\u00a0Terms & Conditions')}</span></div>
+        <div ref={legal} className="or-pie__legal or-gris1"><span>{tx('© 2026 TINGE. Better Business.', '© 2026 Lorem Studio. All rights reserved.')}</span><nav className="or-pie__leg" aria-label="Legal"><a href="#/privacidad">Tratamiento de datos</a><a href="#/terminos">Términos</a><a href="#/cookies">Cookies</a><button type="button" onClick={abrirCookies}>Configurar cookies</button></nav></div>
         {!mz && <div className="or-pie__marca"><p ref={marca}>ORENZA</p></div>}
       </div>
     </footer>

@@ -1326,14 +1326,6 @@
       "href": "#/caso-charms-ikis"
      },
      {
-      "src": "/tinge/ligeros/casos-web-performance-lab-logo.mp4",
-      "poster": "/tinge/casos-web/performance-lab-logo.jpg",
-      "cliente": "Performance Lab",
-      "t": "Logo animado",
-      "r": "16/9",
-      "href": "#/caso-performance-lab"
-     },
-     {
       "src": "/tinge/casos-web/match-intro.mp4",
       "poster": "/tinge/casos-web/match-intro.jpg",
       "cliente": "Match Agency",
@@ -1907,13 +1899,6 @@
       "href": "#/caso-match-agency"
      },
      {
-      "src": "/tinge/ligeros/casos-web-performance-lab-hub.mp4",
-      "poster": "/tinge/casos-web/performance-lab-hub.jpg",
-      "cliente": "Performance Lab",
-      "t": "Recorrido del style guide web",
-      "href": "#/caso-performance-lab"
-     },
-     {
       "src": "/tinge/ligeros/casos-web-wbtv-hub-navegacion.mp4",
       "poster": "/tinge/casos-web/wbtv-hub-navegacion.jpg",
       "cliente": "Warner TV Brand Hub",
@@ -2224,8 +2209,7 @@
       [
        "artesano-eleva-tus-sentidos",
        "charms-ikis",
-       "danet-shake",
-       "performance-lab"
+       "danet-shake"
       ]
      ],
      [
@@ -2257,8 +2241,7 @@
       "Webs y plataformas",
       [
        "bnutrition",
-       "warner-tv-brand-hub",
-       "performance-lab"
+       "warner-tv-brand-hub"
       ]
      ]
     ],
@@ -3683,17 +3666,6 @@
        "Concepto creativo"
       ],
       "href": "#/caso-bimbo"
-     },
-     {
-      "img": "/tinge/casos-web/performance-lab-logo.jpg",
-      "video": "",
-      "cat": "Branding",
-      "cliente": "Performance Lab",
-      "tags": [
-       "Concepto creativo",
-       "Logo e identidad"
-      ],
-      "href": "#/caso-performance-lab"
      },
      {
       "img": "/tinge/casos-web/wbtv-bento-sin.jpg",
@@ -5536,13 +5508,6 @@
       "href": "#/caso-danet-shake"
      },
      {
-      "src": "/tinge/casos-web/performance-lab-logo.jpg",
-      "poster": "/tinge/casos-web/performance-lab-logo.jpg",
-      "cliente": "Performance Lab",
-      "t": "Branding",
-      "href": "#/caso-performance-lab"
-     },
-     {
       "src": "/tinge/casos-web/wbtv-bento-sin.mp4",
       "poster": "/tinge/casos-web/wbtv-bento-sin.jpg",
       "cliente": "Warner Channel TV",
@@ -5562,6 +5527,13 @@
       "cliente": "ESPN Scrum Mundial 2023",
       "t": "Animación",
       "href": "#/caso-espn-scrum-mundial-2023"
+     },
+     {
+      "src": "/media/wf-0b8d1a967c3b.png",
+      "poster": "/media/wf-0b8d1a967c3b.png",
+      "cliente": "Invasión Marvel",
+      "t": "Animación",
+      "href": "#/caso-invasion-marvel"
      }
     ]
    },
@@ -5648,13 +5620,6 @@
       "href": "#/caso-artesano-eleva-tus-sentidos"
      },
      {
-      "src": "/tinge/casos-web/performance-lab-logo.jpg",
-      "poster": "/tinge/casos-web/performance-lab-logo.jpg",
-      "cliente": "Performance Lab",
-      "t": "Branding",
-      "href": "#/caso-performance-lab"
-     },
-     {
       "src": "/tinge/casos-web/wbtv-bento-sin.mp4",
       "poster": "/tinge/casos-web/wbtv-bento-sin.jpg",
       "cliente": "Warner Channel TV",
@@ -5674,6 +5639,13 @@
       "cliente": "ESPN Scrum Mundial 2023",
       "t": "Animación",
       "href": "#/caso-espn-scrum-mundial-2023"
+     },
+     {
+      "src": "/media/wf-0b8d1a967c3b.png",
+      "poster": "/media/wf-0b8d1a967c3b.png",
+      "cliente": "Invasión Marvel",
+      "t": "Animación",
+      "href": "#/caso-invasion-marvel"
      }
     ]
    },
@@ -6430,7 +6402,7 @@
       ""
      ],
      [
-      "Style guide web",
+      "Manual de marca digital",
       ""
      ],
      [
@@ -6453,7 +6425,7 @@
       "src": "/tinge/ligeros/casos-web-performance-lab-hub.mp4",
       "poster": "/tinge/casos-web/performance-lab-hub.jpg",
       "cliente": "Performance Lab",
-      "t": "Recorrido del style guide web",
+      "t": "Recorrido por el manual de marca digital",
       "href": "#/caso-performance-lab"
      },
      {
@@ -6499,27 +6471,6 @@
       "href": "#/caso-warner-channel"
      },
      {
-      "src": "/tinge/mosaico/ikis-fontanar.mp4",
-      "poster": "/tinge/mosaico/ikis-fontanar.jpg",
-      "cliente": "Charms IKIS",
-      "t": "Sistema de producción",
-      "href": "#/caso-charms-ikis"
-     },
-     {
-      "src": "/media/wf-a33d55646fbf.png",
-      "poster": "/media/wf-a33d55646fbf.png",
-      "cliente": "Artesano, Eleva tus sentidos",
-      "t": "Publicidad",
-      "href": "#/caso-artesano-eleva-tus-sentidos"
-     },
-     {
-      "src": "/media/wf-b5b2e6bcd51f.png",
-      "poster": "/media/wf-b5b2e6bcd51f.png",
-      "cliente": "Danet Shake",
-      "t": "Publicidad",
-      "href": "#/caso-danet-shake"
-     },
-     {
       "src": "/media/wf-0b8d1a967c3b.png",
       "poster": "/media/wf-0b8d1a967c3b.png",
       "cliente": "Invasión Marvel",
@@ -6532,6 +6483,27 @@
       "cliente": "F1 Fox Premium, Toolkit",
       "t": "Animación",
       "href": "#/caso-f1-fox-premium-2"
+     },
+     {
+      "src": "/media/wf-6d0f6da65f0f.png",
+      "poster": "/media/wf-6d0f6da65f0f.png",
+      "cliente": "Sabatón",
+      "t": "Animación",
+      "href": "#/caso-sabaton"
+     },
+     {
+      "src": "/tinge/casos-web/soluu-cover-v2.jpg",
+      "poster": "/tinge/casos-web/soluu-cover-v2.jpg",
+      "cliente": "Soluu",
+      "t": "Branding",
+      "href": "#/caso-soluu"
+     },
+     {
+      "src": "/tinge/casos-web/wbtv-hub-caso.mp4",
+      "poster": "/tinge/casos-web/wbtv-hub-caso.jpg",
+      "cliente": "Warner TV Brand Hub",
+      "t": "Brand Hub",
+      "href": "#/caso-warner-tv-brand-hub"
      }
     ]
    },
@@ -7076,13 +7048,6 @@
     "titulo": "Otros <span>casos.</span>",
     "items": [
      {
-      "src": "/tinge/casos-web/performance-lab-logo.jpg",
-      "poster": "/tinge/casos-web/performance-lab-logo.jpg",
-      "cliente": "Performance Lab",
-      "t": "Branding",
-      "href": "#/caso-performance-lab"
-     },
-     {
       "src": "/tinge/casos-web/wbtv-hub-caso.mp4",
       "poster": "/tinge/casos-web/wbtv-hub-caso.jpg",
       "cliente": "Warner TV Brand Hub",
@@ -7116,6 +7081,13 @@
       "cliente": "Artesano, Eleva tus sentidos",
       "t": "Publicidad",
       "href": "#/caso-artesano-eleva-tus-sentidos"
+     },
+     {
+      "src": "/media/wf-b5b2e6bcd51f.png",
+      "poster": "/media/wf-b5b2e6bcd51f.png",
+      "cliente": "Danet Shake",
+      "t": "Publicidad",
+      "href": "#/caso-danet-shake"
      }
     ]
    },

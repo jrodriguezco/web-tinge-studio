@@ -4,6 +4,9 @@ import { lazy, Suspense, useEffect, useState } from 'react'
 import { ScrollTrigger, lenis } from './lab/scroll.js'
 import Tinge, { existe } from './sitios/tinge/Tinge.jsx'
 import Contacto from './sitios/tinge/Contacto.jsx'
+import Legal from './sitios/tinge/Legal.jsx'
+import AvisoCookies from './sitios/tinge/AvisoCookies.jsx'
+import { LEGALES } from './sitios/tinge/legal-textos.js'
 import { CODIGOS_ENLACE } from './sitios/orenza/codigos-enlace.js'
 import { medirPagina, medirCaso, medirPrecios, medirContacto } from './medicion.js'
 import './base.css'
@@ -33,6 +36,7 @@ function resolver(ruta) {
   const limpia = ruta.split('?')[0].replace(/\/$/, '')
   if (limpia === 'tinge-precios' || limpia === 'precios') return conCodigo() ? 'tinge-precios' : 'como-trabajamos'
   if (limpia.startsWith('tinge-caso/')) { const c = `caso-${limpia.split('/')[1]}`; return existe(c) ? c : 'proyectos' }
+  if (Object.hasOwn(LEGALES, limpia)) return limpia
   const slug = ALIAS[limpia] ?? limpia
   return existe(slug) ? slug : ''
 }
@@ -44,8 +48,8 @@ export default function App() {
     window.addEventListener('hashchange', f)
     const clic = (e) => { const a = e.target.closest?.('a[href]'); const c = a && canalDe(a.getAttribute('href')); if (c) medirContacto(c, leer().split('?')[0] || 'inicio') }
     document.addEventListener('click', clic, true)
-    medirPagina()
-    return () => { window.removeEventListener('hashchange', f); document.removeEventListener('click', clic, true) }
+    const dejar = medirPagina()
+    return () => { dejar(); window.removeEventListener('hashchange', f); document.removeEventListener('click', clic, true) }
   }, [])
   const slug = resolver(ruta)
   useEffect(() => {
@@ -55,7 +59,8 @@ export default function App() {
   }, [slug])
   return (
     <>
-      {slug === 'tinge-precios' ? <Suspense fallback={null}><PreciosTinge /></Suspense> : <Tinge key={slug} slug={slug} />}
+      <AvisoCookies />
+      {slug === 'tinge-precios' ? <Suspense fallback={null}><PreciosTinge /></Suspense> : LEGALES[slug] ? <Legal key={slug} slug={slug} /> : <Tinge key={slug} slug={slug} />}
       <Contacto />
     </>
   )

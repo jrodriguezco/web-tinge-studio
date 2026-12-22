@@ -19,12 +19,13 @@ export function ir(ruta, ancla) {
   if (ruta === 'contacto') return abrirContacto()   // la ventana se abre encima, sin salir de la página
   const actual = rutaActual(), misma = actual === ruta || (ruta === 'tinge-final' && actual === 'orenza-tinge')
   if (misma) { ancla ? bajarA(ancla) : lenis.scrollTo(0, { duration: 1.2 }); return }
-  if (ancla) sessionStorage.setItem('tinge-ancla', ancla)
+  if (ancla) try { sessionStorage.setItem('tinge-ancla', ancla) } catch { /* sin almacenamiento */ }
   location.hash = '#/' + ruta
 }
 export function anclaPendiente() {
-  const a = sessionStorage.getItem('tinge-ancla'); if (!a) return
-  sessionStorage.removeItem('tinge-ancla'); setTimeout(() => bajarA(a), 800)
+  let a = null
+  try { a = sessionStorage.getItem('tinge-ancla'); sessionStorage.removeItem('tinge-ancla') } catch { /* sin almacenamiento */ }
+  if (a) setTimeout(() => bajarA(a), 800)
 }
 // Atajo para un enlace: href real (se puede abrir en otra pestaña) y navegación suave al hacer clic
 export const enlace = (ruta, ancla) => ({ href: `#/${ruta}`, onClick: (e) => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); ir(ruta, ancla) } })

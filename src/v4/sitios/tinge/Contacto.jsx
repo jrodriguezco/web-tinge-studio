@@ -2,7 +2,10 @@ import { useEffect, useRef, useState } from 'react'
 import { medirLead } from '../../medicion.js'
 import { CONTACTO } from '../orenza/navegar.js'
 import './contacto.css'
+import { FECHA } from './legal-textos.js'
 import { EVENTO, enviarContacto, paginaActual } from './contacto.js'
+
+const AUTORIZA = `Sí, política del ${FECHA}`
 
 function Ventana({ cerrar }) {
   const caja = useRef(), [estado, setEstado] = useState('listo') // listo | enviando | ok | error
@@ -50,6 +53,7 @@ function Ventana({ cerrar }) {
                 <label>Tamaño de la empresa<select name="tamano" defaultValue=""><option value="">Elige el tamaño</option><option>1-50 personas</option><option>51-200 personas</option><option>201-1000 personas</option><option>Más de 1000 personas</option></select></label>
                 <label className="ss-demo__todo">Qué necesitas resolver<textarea name="mensaje" rows="3" placeholder="Cuéntanos qué necesitas y para cuándo" /></label>
               </div>
+              <label className="ss-demo__aut"><input type="checkbox" name="autorizacion" value={AUTORIZA} required /><span>Autorizo a TINGE S.A.S. a usar mis datos para responderme y dar seguimiento a mi solicitud, y a guardarlos o procesarlos fuera de Colombia, según su <a href="#/privacidad" target="_blank" rel="noreferrer">política de tratamiento de datos</a>. Puedo conocerlos, corregirlos o pedir que los borren en {CONTACTO.correo}.</span></label>
               {estado === 'error' && <p className="ss-demo__error" role="alert">No se pudo enviar. Inténtalo de nuevo o escríbenos a <a href={`mailto:${CONTACTO.correo}`}>{CONTACTO.correo}</a>.</p>}
               <div className="ss-demo__pie"><button type="submit" className="ss-btn ss-btn--chico" disabled={estado === 'enviando'}><span>{estado === 'enviando' ? 'Enviando…' : 'Enviar'}</span></button></div>
             </form>
@@ -81,7 +85,7 @@ export function Suscripcion() {
     const d = Object.fromEntries(new FormData(e.currentTarget))
     if (d['bot-field']) return setEstado('ok')
     setEstado('enviando')
-    try { await enviarContacto({ ...d, mensaje: 'Quiere recibir las ideas de TINGE por correo.', origen: 'suscripción' }); setEstado('ok'); medirLead('suscripción') } catch { setEstado('error') }
+    try { await enviarContacto({ ...d, mensaje: 'Quiere recibir las ideas de TINGE por correo.', origen: 'suscripción', autorizacion: `Al suscribirse, política del ${FECHA}` }); setEstado('ok'); medirLead('suscripción') } catch { setEstado('error') }
   }
   return (
     <>
@@ -90,6 +94,7 @@ export function Suscripcion() {
         <input type="email" name="correo" required placeholder="Tu correo" aria-label="Tu correo" />
         <button className="ss-btn" type="submit" disabled={estado === 'enviando'}><span>{{ listo: 'Suscribirme', enviando: 'Enviando…', ok: '¡Listo! Te escribiremos', error: 'Intentar de nuevo' }[estado]}</span></button>
       </form>
+      <p className="ss-pie__aut">Al suscribirte nos autorizas a escribirte y a guardar tu correo, también fuera de Colombia, según la <a href="#/privacidad">política de tratamiento de datos</a>. Para salirte, escríbenos a {CONTACTO.correo}.</p>
       {estado === 'error' && <p className="ss-demo__error" role="alert">No se pudo enviar. Inténtalo de nuevo o escríbenos a {CONTACTO.correo}.</p>}
     </>
   )

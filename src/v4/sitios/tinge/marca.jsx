@@ -60,7 +60,7 @@ const MEDIA_CASO = {
 const ETIQUETA_SO = {
   'warner-channel': 'Identidad y sistema de marca', 'bimbo': 'Creatividad con IA', 'charms-ikis': 'Sistema creativo',
   'soluu': 'Estrategia e identidad', 'danet-shake': 'Concepto y campaña', 'espn-scrum-mundial-2023': 'Dirección de arte y animación',
-  'invasion-marvel': 'Sistema gráfico en movimiento', 'warner-tv-brand-hub': 'Recursos de marca', 'performance-lab': 'Identidad y herramientas',
+  'invasion-marvel': 'Sistema gráfico en movimiento', 'warner-tv-brand-hub': 'Recursos de marca', 'performance-lab': 'Identidad de marca',
   'good-taste': 'Estrategia, identidad y empaque', 'match-agency': 'Identidad de marca', 'bnutrition': 'Experiencia digital',
 }
 const CASOS_SO = {

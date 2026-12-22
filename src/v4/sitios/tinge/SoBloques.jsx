@@ -9,7 +9,7 @@ const vid = (s) => /\.(mp4|webm)$/.test(s || '')
 if (typeof document !== 'undefined' && !window.__soEnteras2) {
   window.__soEnteras2 = true
   const limpiar = (el, caja) => {
-    el.style.objectFit = ''; el.style.objectPosition = ''
+    el.style.objectFit = ''; el.style.objectPosition = ''; el.style.removeProperty('--p')
     if (caja && !caja.matches('.sv-portada')) for (const k of ['aspectRatio', 'minHeight', 'height', 'width', 'maxWidth', 'justifySelf', 'alignSelf']) caja.style[k] = ''
     const pz = caja && caja.closest('.so-muestra__pieza'); if (pz) pz.style.flex = ''
   }
@@ -36,7 +36,7 @@ if (typeof document !== 'undefined' && !window.__soEnteras2) {
     if (!r.width || !r.height) return
     const escondido = rc > pieza ? 1 - pieza / rc : 1 - rc / pieza
     if (escondido <= 0.08) return
-    if (caja.matches('.sv-portada')) { el.style.objectFit = 'contain'; el.style.objectPosition = '50% 50%'; return }
+    if (caja.matches('.sv-portada')) { el.style.objectFit = 'contain'; el.style.objectPosition = '50% 50%'; el.style.setProperty('--p', pieza.toFixed(4)); return }
     if (caja.matches('.so-muestra__media')) {
       caja.style.aspectRatio = `${w} / ${h}`
       const pz = caja.closest('.so-muestra__pieza')

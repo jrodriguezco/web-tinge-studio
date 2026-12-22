@@ -1126,5 +1126,10 @@
   .so .so-caso__panel--ancho .ss-partida__tx > .so-caso__cab + .so-etq { margin-top: 4px !important; }
 }
 @media (min-width: 1101px) {
-  .so .sv-portada--der .sv-portada__fondo[style*="contain"] { width: auto; max-width: 46%; height: calc(100% - 80px); top: 40px; right: calc(var(--lado) + 4vw); border-radius: 20px; -webkit-mask-image: none; mask-image: none; }
+  
+  .so .sv-portada--der .sv-portada__fondo[style*="contain"] { top: 0; bottom: 0; right: calc(var(--lado) + 4vw); margin: auto 0; width: min(46%, calc(460px * var(--p, 1.7778))); height: auto; aspect-ratio: var(--p, 1.7778); border-radius: 20px; -webkit-mask-image: none; mask-image: none; }
+}
+@media (max-width: 1100px) {
+  .so .sv-portada--der .sv-portada__fondo { width: calc(100% - 2 * var(--lado)); margin: 16px auto 0; border-radius: 16px; -webkit-mask-image: none; mask-image: none; }
+  .so .sv-portada--der .sv-portada__fondo[style*="contain"] { width: min(calc(100% - 2 * var(--lado)), calc(420px * var(--p, 1.7778))); height: auto; aspect-ratio: var(--p, 1.7778); }
 }

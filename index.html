@@ -2,15 +2,12 @@
 <html lang="es" data-wf-page="65dbf048dfd69f5cab7a701a" data-wf-site="65dbf048dfd69f5cab7a6fc2">
   <head>
     <meta charset="UTF-8" />
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-S4Y605DSRM"></script>
+    <!-- Google Analytics: la etiqueta la carga src/v4/medicion.js, solo si la persona acepta las cookies -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag() {
         dataLayer.push(arguments);
       }
-      gtag("js", new Date());
-
       // El código del enlace del correo (?r=...) se guarda en la sesión y se
       // quita de la URL antes de que GA4 lea la página: así no llega a Google.
       // Lo lee la página de precios (src/pages/v3/Pricing.jsx).
@@ -25,15 +22,6 @@
           }
         } catch (e) {}
       })();
-
-      // Vistas de página: las cuenta GA4 solo (carga de página y cambios de
-      // URL, la opción que Google recomienda para sitios de una sola página).
-      // Los demás eventos los manda la app (src/lib/medicion.js).
-      // Solo se configura en tingestudio.co y en las vistas previas de Netlify:
-      // las pruebas locales (localhost o la IP de la red) no llegan a Google.
-      if (/(^|\.)tingestudio\.co$|\.netlify\.app$/.test(window.location.hostname)) {
-        gtag("config", "G-S4Y605DSRM");
-      }
     </script>
     <title>TINGE · Better Business</title>
     <meta name="description" content="Estudio creativo: marcas, campañas y contenido con IA, 3D y motion." />
@@ -66,6 +54,7 @@
       <input type="text" name="tamano" />
       <textarea name="mensaje"></textarea>
       <input type="text" name="origen" />
+      <input type="text" name="autorizacion" />
     </form>
     <script type="module" src="/src/main.jsx"></script>
   </body>
