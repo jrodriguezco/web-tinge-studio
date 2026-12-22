@@ -197,12 +197,14 @@ export function SoLogro({ b }) {
 export function SoMuestra({ b }) {
   const alto = b.bento ? 0 : b.alto || (b.items.some((x) => x.r) ? 400 : 0), tira = !b.bento && (b.items.length > 3 || !!alto)
   const pista = useRef()
+  const [sobra, setSobra] = useState(false)
+  useEffect(() => { const e = pista.current, m = () => setSobra(e.scrollWidth > e.clientWidth + 20); m(); const o = new ResizeObserver(m); o.observe(e); return () => o.disconnect() }, [])
   const mover = (d) => pista.current.scrollBy({ left: d * pista.current.clientWidth * 0.7, behavior: 'smooth' })
   return (
     <section className={`so-muestra${tira ? ' so-muestra--tira' : ''}${b.vertical ? ' so-muestra--vertical' : ''}${alto ? ' so-muestra--alto' : ''}${b.bento ? ' so-muestra--bento' : ''}`} style={alto ? { '--alto': `${alto}px` } : undefined}>
       <div className="so-muestra__cab">
         <div><p className="so-etq">{b.etq || 'Trabajo real'}</p><Sube as="h2" className="so-h2 so-anim" dangerouslySetInnerHTML={{ __html: b.titulo }} /></div>
-        {tira && b.items.length > 3 && <div className="so-muestra__fl"><button type="button" onClick={() => mover(-1)} aria-label="Anteriores"><svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5" /></svg></button><button type="button" onClick={() => mover(1)} aria-label="Siguientes"><svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5" /></svg></button></div>}
+        {tira && sobra && <div className="so-muestra__fl"><button type="button" onClick={() => mover(-1)} aria-label="Anteriores"><svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5" /></svg></button><button type="button" onClick={() => mover(1)} aria-label="Siguientes"><svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5" /></svg></button></div>}
       </div>
       <div className="so-muestra__pista" ref={pista}>
         {b.items.map((x, i) => (

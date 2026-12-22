@@ -2967,6 +2967,7 @@
      {
       "img": "/tinge/casos-web/wbtv-bento-sin.jpg",
       "video": "/tinge/casos-web/wbtv-bento-sin.mp4",
+      "r": "4 / 5",
       "cat": "Rebranding + Brand Hub",
       "cliente": "Warner Channel TV",
       "tags": [
@@ -2978,6 +2979,7 @@
      {
       "img": "/tinge/casos-web/wbtv-hub-caso.jpg",
       "video": "/tinge/casos-web/wbtv-hub-caso.mp4",
+      "r": "4 / 5",
       "cat": "Brand Hub",
       "cliente": "Warner TV Brand Hub",
       "tags": [
@@ -3009,8 +3011,9 @@
       "href": "#/caso-artesano-eleva-tus-sentidos"
      },
      {
-      "img": "/casos/ikis-cover.jpg",
-      "video": "/tinge/ligeros/casos-ikis-hero.mp4",
+      "img": "/tinge/soluciones/tarjetas/ikis.jpg",
+      "video": "/tinge/soluciones/tarjetas/ikis.mp4",
+      "r": "4 / 5",
       "cat": "Sistema de producción",
       "cliente": "Charms IKIS",
       "tags": [
@@ -3073,8 +3076,7 @@
      ]
     ],
     "capas": {
-     "fondo": "/tinge/soluciones/grandes-reto-v1.jpg",
-     "recorte": "/tinge/soluciones/grandes-reto-v1-recorte.webp",
+     "fondo": "/tinge/soluciones/grandes-reto-v3.jpg",
      "arriba": "Better",
      "abajo": "scale."
     },
@@ -3211,8 +3213,7 @@
       "Pedidos, aprobaciones y reportes ordenados, con acuerdo de servicio y confidencialidad."
      ]
     ],
-    "img": "/tinge/soluciones/grandes-banner-v1.jpg",
-    "pos": "72% 50%",
+    "img": "/tinge/soluciones/grandes-modelo-v3.jpg",
     "ico0": 4
    },
    {
@@ -3309,8 +3310,7 @@
     "p": "Marca, campañas, video y tecnología con un equipo externo que trabaja a tu ritmo. Empiezas por lo que más urge y vas sumando servicios con un solo equipo.",
     "tarjetas": [
      {
-      "img": "/tinge/casos-web/soluu-cover-v2.jpg",
-      "video": "",
+      "img": "/tinge/casos-web/soluu-casco.jpg",
       "cat": "Branding",
       "cliente": "Soluu",
       "tags": [
@@ -3342,8 +3342,9 @@
       "href": "#/caso-performance-lab"
      },
      {
-      "img": "/casos/ikis-cover.jpg",
-      "video": "/tinge/ligeros/casos-ikis-hero.mp4",
+      "img": "/tinge/soluciones/tarjetas/ikis.jpg",
+      "video": "/tinge/soluciones/tarjetas/ikis.mp4",
+      "r": "4 / 5",
       "cat": "Sistema de producción",
       "cliente": "Charms IKIS",
       "tags": [
@@ -3364,8 +3365,8 @@
       "href": "#/caso-bimbo"
      },
      {
-      "img": "/tinge/casos-web/match-portada.jpg",
-      "video": "",
+      "img": "/tinge/soluciones/tarjetas/match.jpg",
+      "r": "4 / 5",
       "cat": "Branding",
       "cliente": "Match Agency",
       "tags": [
@@ -3417,11 +3418,10 @@
      ]
     ],
     "capas": {
-     "fondo": "/tinge/soluciones/crecimiento-reto-v1.jpg",
-     "recorte": "/tinge/soluciones/crecimiento-reto-v1-recorte.webp",
+     "fondo": "/tinge/soluciones/crecimiento-reto-v3.jpg",
      "arriba": "Better",
      "abajo": "momentum.",
-     "tamB": "11cqw"
+     "tamB": "12.5cqw"
     },
     "ico0": 0
    },
@@ -3549,8 +3549,7 @@
       "Gestión de proyectos y trabajo a la vista en B-work, para que revises las piezas mientras avanzan."
      ]
     ],
-    "img": "/tinge/soluciones/crecimiento-banner-v1.jpg",
-    "pos": "100% 50%",
+    "img": "/tinge/soluciones/crecimiento-modelo-v3.jpg",
     "ico0": 4
    },
    {
@@ -3635,8 +3634,9 @@
     "p": "Creamos el concepto, las piezas y los videos de tus campañas y lanzamientos, y sumamos un equipo que produce junto al tuyo. Entregamos el key visual y las guías para que tus equipos y proveedores desplieguen cada pieza con la misma idea.",
     "tarjetas": [
      {
-      "img": "/casos/ikis-cover.jpg",
-      "video": "/tinge/ligeros/casos-ikis-hero.mp4",
+      "img": "/tinge/soluciones/tarjetas/ikis.jpg",
+      "video": "/tinge/soluciones/tarjetas/ikis.mp4",
+      "r": "4 / 5",
       "cat": "Sistema de producción",
       "cliente": "Charms IKIS",
       "tags": [
@@ -3670,6 +3670,7 @@
      {
       "img": "/tinge/casos-web/wbtv-bento-sin.jpg",
       "video": "/tinge/casos-web/wbtv-bento-sin.mp4",
+      "r": "4 / 5",
       "cat": "Rebranding + Brand Hub",
       "cliente": "Warner Channel TV",
       "tags": [
@@ -3732,8 +3733,7 @@
      ]
     ],
     "capas": {
-     "fondo": "/tinge/soluciones/marketing-reto-v1.jpg",
-     "recorte": "/tinge/soluciones/marketing-reto-v1-recorte.webp",
+     "fondo": "/tinge/soluciones/marketing-reto-v3.jpg",
      "arriba": "Better",
      "abajo": "timing."
     },
@@ -3870,8 +3870,7 @@
       "Flujos y tiempos acordados, con un equipo que produce junto al tuyo."
      ]
     ],
-    "img": "/tinge/soluciones/marketing-banner-v1.jpg",
-    "pos": "92% 50%",
+    "img": "/tinge/soluciones/marketing-modelo-v3.jpg",
     "ico0": 4
    },
    {
@@ -3981,6 +3980,7 @@
      {
       "img": "/tinge/casos-web/wbtv-bento-sin.jpg",
       "video": "/tinge/casos-web/wbtv-bento-sin.mp4",
+      "r": "4 / 5",
       "cat": "Rebranding + Brand Hub",
       "cliente": "Warner Channel TV",
       "tags": [
@@ -3990,8 +3990,9 @@
       "href": "#/caso-warner-channel"
      },
      {
-      "img": "/casos/ikis-cover.jpg",
-      "video": "/tinge/ligeros/casos-ikis-hero.mp4",
+      "img": "/tinge/soluciones/tarjetas/ikis.jpg",
+      "video": "/tinge/soluciones/tarjetas/ikis.mp4",
+      "r": "4 / 5",
       "cat": "Sistema de producción",
       "cliente": "Charms IKIS",
       "tags": [
@@ -4003,6 +4004,7 @@
      {
       "img": "/tinge/casos-web/wbtv-hub-caso.jpg",
       "video": "/tinge/casos-web/wbtv-hub-caso.mp4",
+      "r": "4 / 5",
       "cat": "Brand Hub",
       "cliente": "Warner TV Brand Hub",
       "tags": [
@@ -4065,12 +4067,9 @@
      ]
     ],
     "capas": {
-     "fondo": "/tinge/soluciones/marca-reto-v1.jpg",
-     "recorte": "/tinge/soluciones/marca-reto-v1-recorte.webp",
+     "fondo": "/tinge/soluciones/marca-reto-v3.jpg",
      "arriba": "Better",
-     "abajo": "together.",
-     "escala": 1.3,
-     "origen": "0% 0%"
+     "abajo": "together."
     },
     "ico0": 0
    },
@@ -4198,8 +4197,7 @@
       "Gestión de proyectos para pedir, revisar y aprobar sin perder el hilo, con tiempos acordados."
      ]
     ],
-    "img": "/tinge/soluciones/marca-banner-v1.jpg",
-    "pos": "86% 50%",
+    "img": "/tinge/soluciones/marca-modelo-v3.jpg",
     "ico0": 4
    },
    {
@@ -4295,8 +4293,9 @@
       "href": "#/caso-bimbo"
      },
      {
-      "img": "/casos/ikis-cover.jpg",
-      "video": "/tinge/ligeros/casos-ikis-hero.mp4",
+      "img": "/tinge/soluciones/tarjetas/ikis.jpg",
+      "video": "/tinge/soluciones/tarjetas/ikis.mp4",
+      "r": "4 / 5",
       "cat": "Sistema de producción",
       "cliente": "Charms IKIS",
       "tags": [
@@ -4381,12 +4380,9 @@
      ]
     ],
     "capas": {
-     "fondo": "/tinge/soluciones/consumo-reto-v1.jpg",
-     "recorte": "/tinge/soluciones/consumo-reto-v1-recorte.webp",
+     "fondo": "/tinge/soluciones/consumo-reto-v3.jpg",
      "arriba": "Better",
-     "abajo": "taste.",
-     "escala": 1.3,
-     "origen": "0% 0%"
+     "abajo": "taste."
     },
     "ico0": 0
    },
@@ -4521,8 +4517,7 @@
       "Un equipo que coordina alcance, plazos y entregas por formato, para que producir más no se vuelva desorden."
      ]
     ],
-    "img": "/tinge/soluciones/consumo-banner-v1.jpg",
-    "pos": "85% 50%",
+    "img": "/tinge/soluciones/consumo-modelo-v3.jpg",
     "ico0": 4
    },
    {
@@ -4617,6 +4612,7 @@
      {
       "img": "/tinge/casos-web/wbtv-bento-sin.jpg",
       "video": "/tinge/casos-web/wbtv-bento-sin.mp4",
+      "r": "4 / 5",
       "cat": "Rebranding + Brand Hub",
       "cliente": "Warner Channel TV",
       "tags": [
@@ -4628,6 +4624,7 @@
      {
       "img": "/tinge/casos-web/wbtv-hub-caso.jpg",
       "video": "/tinge/casos-web/wbtv-hub-caso.mp4",
+      "r": "4 / 5",
       "cat": "Brand Hub",
       "cliente": "Warner TV Brand Hub",
       "tags": [
@@ -4712,8 +4709,7 @@
      ]
     ],
     "capas": {
-     "fondo": "/tinge/soluciones/entretenimiento-reto-v1.jpg",
-     "recorte": "/tinge/soluciones/entretenimiento-reto-v1-recorte.webp",
+     "fondo": "/tinge/soluciones/entretenimiento-reto-v3.jpg",
      "arriba": "Better",
      "abajo": "stories."
     },
@@ -4837,8 +4833,7 @@
       "Un sistema que tus equipos y proveedores usan a diario, para que nadie pida archivos por correo."
      ]
     ],
-    "img": "/tinge/soluciones/entretenimiento-banner-v1.jpg",
-    "pos": "100% 50%",
+    "img": "/tinge/soluciones/entretenimiento-modelo-v3.jpg",
     "ico0": 4
    },
    {

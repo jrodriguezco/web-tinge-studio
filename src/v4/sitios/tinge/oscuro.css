@@ -455,7 +455,8 @@
   .so .ss .ss-casos > .ss-h2, .so.ss .ss-casos > .ss-h2 { font-size: 44px; margin-top: 18px; }
   .so .ss .ss-casos > .ss-casos__txt, .so.ss .ss-casos > .ss-casos__txt { grid-column: 1; margin: 14px var(--m) 0; font-size: 16px; }
 }
-.so .tg-cinta__b { color: #AD95FF; } 
+.so .tg-cinta li, .so .tg-cinta span { white-space: nowrap; flex: none; }
+.so .tg-cinta__b { color: #4141FF; } 
 .so .ss-casos { --m: max(32px, calc((100% - 1216px) / 2)); }
 .so .ss .ss-casos > .ss-h2, .so.ss .ss-casos > .ss-h2 { padding: 0; max-width: none; display: block; }
 .so .ss .ss-casos > .ss-eyebrow, .so.ss .ss-casos > .ss-eyebrow { display: inline-flex; flex-direction: row; }

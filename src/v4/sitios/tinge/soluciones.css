@@ -28,6 +28,13 @@
 .ss.so .sol-panel { display: grid; grid-template-columns: 1fr 1fr; min-height: 760px; }
 .ss.so .sol-panel__media { position: relative; overflow: hidden; background: #17171B; }
 .ss.so .sol-panel__media > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ss.so .sol-panel__media > img, .ss.so .sol-panel .sol-capas img { object-position: 50% 100%; }
+@media (min-width: 1441px) { .ss.so .sol-panel { min-height: min(59vw, 1200px); } }
+@media (min-width: 761px) { .ss.so .sol-panel .so-capas__t--a { font-size: min(19.5cqw, 150px); } .ss.so .sol-panel .so-capas__t--b { font-size: min(var(--cap-b, 14cqw), 108px); top: min(19.5cqw, 150px); } }
+@media (min-width: 901px) and (max-width: 1280px) {
+  .ss.so .sol-panel--violeta { background: #CDAFFF; } .ss.so .sol-panel--cobalto { background: #4141FF; }
+  .ss.so .sol-panel__media { aspect-ratio: 4 / 5; align-self: center; margin: 32px 0 32px 32px; border-radius: 20px; }
+}
 .ss.so .sol-panel .sol-capas { position: absolute; inset: 0; aspect-ratio: auto; height: 100%; }
 .ss.so .sol-panel__tx { padding: 72px var(--lado) 80px 64px; }
 .ss.so .sol-panel--violeta .sol-panel__tx { background: #CDAFFF; color: #17171B; }
@@ -114,7 +121,7 @@
   .ss.so .sol-tags { flex-wrap: wrap; }
   .ss.so .sol-tags i { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .ss.so .sol-panel { grid-template-columns: 1fr; min-height: 0; }
-  .ss.so .sol-panel__media { aspect-ratio: 4 / 3; }
+  .ss.so .sol-panel__media { aspect-ratio: 4 / 5; } 
   .ss.so .sol-panel__tx { padding: 48px 20px 56px; }
   .ss.so .sol-panel__lead { font-size: 17px; }
   .ss.so .sol-panel__grid { grid-template-columns: 1fr; gap: 32px; margin-top: 40px; }

@@ -41,7 +41,7 @@ export function SolPortada({ b, demo }) {
       <div className="sol-tarjetas" ref={pista}>
         {b.tarjetas.map((t, i) => (
           <a key={t.href + i} className={`sol-tarjeta sol-tarjeta--${i % 5}`} href={t.href}>
-            <span className="sol-tarjeta__media">{t.video ? <video src={t.video} poster={t.img} autoPlay muted loop playsInline /> : <img src={t.img} alt="" loading="lazy" />}</span>
+            <span className="sol-tarjeta__media" style={t.r ? { aspectRatio: t.r } : undefined}>{t.video ? <video src={t.video} poster={t.img} autoPlay muted loop playsInline /> : <img src={t.img} alt="" loading="lazy" />}</span>
             <span className="sol-tarjeta__pie"><small>{t.cat}</small><b>{t.cliente}</b><span className="sol-tags">{t.tags.map((x) => <i key={x}>{x}</i>)}</span></span>
           </a>
         ))}
@@ -56,12 +56,12 @@ export function SolPanel({ b }) {
       <div className="sol-panel__media">
         {b.capas ? (
           <div className="so-capas sol-capas" style={{ '--cap-esc': b.capas.escala || 1, '--cap-org': b.capas.origen || '50% 50%', ...(b.capas.tamB ? { '--cap-b': b.capas.tamB } : {}) }}>
-            <img src={b.capas.fondo} alt="" loading="lazy" />
+            <img src={b.capas.fondo} alt="" loading="lazy" style={b.capas.pos ? { objectPosition: b.capas.pos } : undefined} />
             <span className="so-capas__t so-capas__t--a">{b.capas.arriba}</span>
             <span className="so-capas__t so-capas__t--b">{b.capas.abajo}</span>
-            <img className="so-capas__recorte" src={b.capas.recorte} alt="" loading="lazy" />
+            {b.capas.recorte && <img className="so-capas__recorte" src={b.capas.recorte} alt="" loading="lazy" />}
           </div>
-        ) : <img src={b.img} alt="" loading="lazy" style={{ objectPosition: b.pos || '50% 50%' }} />}
+        ) : <img src={b.img} alt="" loading="lazy" style={b.pos ? { objectPosition: b.pos } : undefined} />}
       </div>
       <div className="sol-panel__tx">
         <Sube as="p" className="sol-ey sol-ey--linea">{b.ey}</Sube>
