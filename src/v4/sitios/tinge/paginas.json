@@ -523,7 +523,7 @@
     "bento": true,
     "items": [
      {
-      "src": "/tinge/casos-web/wbtv-hub-navegacion.mp4",
+      "src": "/tinge/ligeros/casos-web-wbtv-hub-navegacion.mp4",
       "poster": "/tinge/casos-web/wbtv-hub-navegacion.jpg",
       "cliente": "Warner TV Brand Hub",
       "t": "Recorrido por la plataforma",
@@ -531,7 +531,7 @@
       "href": "#/caso-warner-tv-brand-hub"
      },
      {
-      "src": "/tinge/casos-web/wbtv-hub-logos.mp4",
+      "src": "/tinge/ligeros/casos-web-wbtv-hub-logos.mp4",
       "poster": "/tinge/casos-web/wbtv-hub-logos.jpg",
       "cliente": "Warner TV Brand Hub",
       "t": "Vista previa de las versiones del logo",
@@ -539,7 +539,7 @@
       "href": "#/caso-warner-tv-brand-hub"
      },
      {
-      "src": "/tinge/casos-web/performance-lab-hub.mp4",
+      "src": "/tinge/ligeros/casos-web-performance-lab-hub.mp4",
       "poster": "/tinge/casos-web/performance-lab-hub.jpg",
       "cliente": "Performance Lab",
       "t": "Recorrido por su manual de marca digital",
@@ -704,7 +704,7 @@
     "solucion": "Llevamos tu marca a cada objeto con un mismo sistema, para que todo se vea de la misma familia.",
     "resultado": "Piezas que se reconocen en la góndola, en la feria y en la mano de tu cliente.",
     "modelo": "Se suma a tu proyecto de marca, según las líneas y referencias que necesites. No incluye impresión ni producción física.",
-    "media": "/casos/ikis-hero.mp4",
+    "media": "/tinge/ligeros/casos-ikis-hero.mp4",
     "poster": "/casos/ikis-cover.jpg",
     "capas": {
      "fondo": "/tinge/servicios/empaques-reto-v2.jpg",
@@ -1302,7 +1302,7 @@
     "alto": 400,
     "items": [
      {
-      "src": "/videos/warner-id-preview.mp4",
+      "src": "/tinge/ligeros/videos-warner-id-preview.mp4",
       "poster": "/videos/warner-id-preview.jpg",
       "cliente": "Warner Channel TV",
       "t": "ID de canal",
@@ -1310,7 +1310,7 @@
       "href": "#/caso-warner-channel"
      },
      {
-      "src": "/casos/ikis-hero.mp4",
+      "src": "/tinge/ligeros/casos-ikis-hero.mp4",
       "poster": "/casos/ikis-hero.jpg",
       "cliente": "Charms IKIS",
       "t": "Hero de campaña",
@@ -1318,7 +1318,7 @@
       "href": "#/caso-charms-ikis"
      },
      {
-      "src": "/casos/ikis-fooh-fontanar.mp4",
+      "src": "/tinge/ligeros/casos-ikis-fooh-fontanar.mp4",
       "poster": "/casos/ikis-fooh-fontanar.jpg",
       "cliente": "Charms IKIS",
       "t": "FOOH en Fontanar",
@@ -1326,7 +1326,7 @@
       "href": "#/caso-charms-ikis"
      },
      {
-      "src": "/tinge/casos-web/performance-lab-logo.mp4",
+      "src": "/tinge/ligeros/casos-web-performance-lab-logo.mp4",
       "poster": "/tinge/casos-web/performance-lab-logo.jpg",
       "cliente": "Performance Lab",
       "t": "Logo animado",
@@ -1342,7 +1342,7 @@
       "href": "#/caso-match-agency"
      },
      {
-      "src": "/casos/ikis-fooh-arkadia.mp4",
+      "src": "/tinge/ligeros/casos-ikis-fooh-arkadia.mp4",
       "poster": "/casos/ikis-fooh-arkadia.jpg",
       "cliente": "Charms IKIS",
       "t": "FOOH en Arkadia",
@@ -1445,7 +1445,7 @@
     "autor": "",
     "cifras": [],
     "img": "/tinge/casos/espn/hero-16x9.jpg",
-    "video": "/tinge/casos/espn/hero-16x9.mp4",
+    "video": "/tinge/ligeros/casos-espn-hero-16x9.mp4",
     "imgCentro": true,
     "href": "#/caso-espn-scrum-mundial-2023"
    },
@@ -1552,7 +1552,7 @@
       "href": "#/caso-charms-ikis"
      },
      {
-      "src": "/casos/ikis-fooh-fontanar.mp4",
+      "src": "/tinge/ligeros/casos-ikis-fooh-fontanar.mp4",
       "poster": "/casos/ikis-fooh-fontanar.jpg",
       "cliente": "Charms IKIS",
       "t": "FOOH en Fontanar",
@@ -1560,7 +1560,7 @@
       "href": "#/caso-charms-ikis"
      },
      {
-      "src": "/casos/ikis-fooh-arkadia.mp4",
+      "src": "/tinge/ligeros/casos-ikis-fooh-arkadia.mp4",
       "poster": "/casos/ikis-fooh-arkadia.jpg",
       "cliente": "Charms IKIS",
       "t": "FOOH en Arkadia",
@@ -1701,7 +1701,7 @@
     "solucion": "Armamos un equipo a tu medida que trabaja con el tuyo, con capacidad contratada y tiempos acordados.",
     "resultado": "Capacidad de ejecución flexible, coordinada y que crece cuando la necesitas.",
     "modelo": "Contrato mensual de operación creativa.",
-    "media": "/casos/ikis-hero.mp4",
+    "media": "/tinge/ligeros/casos-ikis-hero.mp4",
     "poster": "/casos/ikis-cover.jpg",
     "capas": {
      "fondo": "/tinge/servicios/equipo-reto-v1.jpg",
@@ -1907,14 +1907,14 @@
       "href": "#/caso-match-agency"
      },
      {
-      "src": "/tinge/casos-web/performance-lab-hub.mp4",
+      "src": "/tinge/ligeros/casos-web-performance-lab-hub.mp4",
       "poster": "/tinge/casos-web/performance-lab-hub.jpg",
       "cliente": "Performance Lab",
       "t": "Recorrido del style guide web",
       "href": "#/caso-performance-lab"
      },
      {
-      "src": "/tinge/casos-web/wbtv-hub-navegacion.mp4",
+      "src": "/tinge/ligeros/casos-web-wbtv-hub-navegacion.mp4",
       "poster": "/tinge/casos-web/wbtv-hub-navegacion.jpg",
       "cliente": "Warner TV Brand Hub",
       "t": "Recorrido por la plataforma",
@@ -2051,7 +2051,7 @@
     "solucion": "Mapeamos cómo trabajas hoy y rediseñamos el flujo. Luego automatizamos lo que conviene, lo probamos y lo dejamos documentado y con monitoreo.",
     "resultado": "Menos carga manual, menos fricción y procesos que cualquiera puede repetir.",
     "modelo": "Procesos: proyecto de optimización con acompañamiento recurrente. Automatización e IA: proyecto de implementación con mantenimiento mensual.",
-    "media": "/casos/ikis-hero.mp4",
+    "media": "/tinge/ligeros/casos-ikis-hero.mp4",
     "poster": "/casos/ikis-cover.jpg",
     "capas": {
      "fondo": "/tinge/servicios/procesos-reto-v1.jpg",
@@ -2292,7 +2292,7 @@
       "cliente": "Charms IKIS",
       "etiqueta": "Sistema visual y animación",
       "img": "/casos/ikis-cover.jpg",
-      "video": "/casos/ikis-hero.mp4",
+      "video": "/tinge/ligeros/casos-ikis-hero.mp4",
       "href": "#/caso-charms-ikis"
      },
      {
@@ -3027,7 +3027,7 @@
      },
      {
       "img": "/casos/ikis-cover.jpg",
-      "video": "/casos/ikis-hero.mp4",
+      "video": "/tinge/ligeros/casos-ikis-hero.mp4",
       "cat": "Sistema de producción",
       "cliente": "Charms IKIS",
       "tags": [
@@ -3360,7 +3360,7 @@
      },
      {
       "img": "/casos/ikis-cover.jpg",
-      "video": "/casos/ikis-hero.mp4",
+      "video": "/tinge/ligeros/casos-ikis-hero.mp4",
       "cat": "Sistema de producción",
       "cliente": "Charms IKIS",
       "tags": [
@@ -3653,7 +3653,7 @@
     "tarjetas": [
      {
       "img": "/casos/ikis-cover.jpg",
-      "video": "/casos/ikis-hero.mp4",
+      "video": "/tinge/ligeros/casos-ikis-hero.mp4",
       "cat": "Sistema de producción",
       "cliente": "Charms IKIS",
       "tags": [
@@ -4019,7 +4019,7 @@
      },
      {
       "img": "/casos/ikis-cover.jpg",
-      "video": "/casos/ikis-hero.mp4",
+      "video": "/tinge/ligeros/casos-ikis-hero.mp4",
       "cat": "Sistema de producción",
       "cliente": "Charms IKIS",
       "tags": [
@@ -4324,7 +4324,7 @@
      },
      {
       "img": "/casos/ikis-cover.jpg",
-      "video": "/casos/ikis-hero.mp4",
+      "video": "/tinge/ligeros/casos-ikis-hero.mp4",
       "cat": "Sistema de producción",
       "cliente": "Charms IKIS",
       "tags": [
@@ -4971,7 +4971,7 @@
     "cadena": "Una marca que lleva décadas en la casa de la gente. El encargo real fue darle sentido a una promesa que ya existía: “Cada vez mejor”.",
     "solucion": "Creamos una identidad en movimiento para Latinoamérica y un hub digital para que cada equipo la aplique con consistencia.",
     "modelo": "No tocar lo que la gente ya quiere de la marca: hacer que se mueva y que cada equipo pueda aplicarla con consistencia.",
-    "media": "/videos/warner-id-preview.mp4",
+    "media": "/tinge/ligeros/videos-warner-id-preview.mp4",
     "poster": ""
    },
    {
@@ -5303,7 +5303,7 @@
     "bg": "#212126",
     "oscuro": true,
     "der": true,
-    "fondo": "/casos/ikis-hero.mp4",
+    "fondo": "/tinge/ligeros/casos-ikis-hero.mp4",
     "fondoPoster": "/casos/ikis-cover.jpg",
     "h1": "serif"
    },
@@ -5318,7 +5318,7 @@
     "cadena": "El lanzamiento de los coleccionables IKIS: los personajes tenían que vivir en muchos formatos a la vez, y la producción tradicional no escalaba.",
     "solucion": "Diseñamos un sistema visual que anima los personajes y los adapta a FOOH, redes y punto de venta.",
     "modelo": "Diseñar el sistema una vez para no empezar cada formato desde cero.",
-    "media": "/casos/ikis-fooh-fontanar.mp4",
+    "media": "/tinge/ligeros/casos-ikis-fooh-fontanar.mp4",
     "poster": ""
    },
    {
@@ -5699,7 +5699,7 @@
     "bg": "#212126",
     "oscuro": true,
     "der": true,
-    "fondo": "/tinge/casos/espn/hero-16x9.mp4",
+    "fondo": "/tinge/ligeros/casos-espn-hero-16x9.mp4",
     "fondoPoster": "/tinge/casos/espn/hero-16x9.jpg",
     "h1": "serif"
    },
@@ -6413,7 +6413,7 @@
     "sinComillas": true,
     "cadena": "Promitec lanzó Performance Lab, un programa para productores avícolas y porcícolas, y necesitaba una marca propia.",
     "solucion": "Creamos una marca que habla de rendimiento, con un universo oscuro y verde y un concepto que guía cada pieza.",
-    "media": "/tinge/casos-web/performance-lab-logo.mp4",
+    "media": "/tinge/ligeros/casos-web-performance-lab-logo.mp4",
     "poster": ""
    },
    {
@@ -6450,7 +6450,7 @@
     "alto": 440,
     "items": [
      {
-      "src": "/tinge/casos-web/performance-lab-hub.mp4",
+      "src": "/tinge/ligeros/casos-web-performance-lab-hub.mp4",
       "poster": "/tinge/casos-web/performance-lab-hub.jpg",
       "cliente": "Performance Lab",
       "t": "Recorrido del style guide web",
@@ -6557,7 +6557,7 @@
     "bg": "#212126",
     "oscuro": true,
     "der": true,
-    "fondo": "/tinge/casos-web/wbtv-hub-logos.mp4",
+    "fondo": "/tinge/ligeros/casos-web-wbtv-hub-logos.mp4",
     "fondoPoster": "/tinge/casos-web/wbtv-hub-logos.jpg",
     "h1": "serif"
    },
@@ -6570,7 +6570,7 @@
     "sinComillas": true,
     "cadena": "El rebranding de Warner TV tenía que vivir en el día a día de los equipos de on-air, digital y proveedores en toda Latinoamérica.",
     "solucion": "Construimos un sitio privado con el style guide, el toolkit y los archivos listos para descargar.",
-    "media": "/tinge/casos-web/wbtv-hub-navegacion.mp4",
+    "media": "/tinge/ligeros/casos-web-wbtv-hub-navegacion.mp4",
     "poster": ""
    },
    {
@@ -6607,7 +6607,7 @@
     "alto": 440,
     "items": [
      {
-      "src": "/tinge/casos-web/wbtv-hub-logos.mp4",
+      "src": "/tinge/ligeros/casos-web-wbtv-hub-logos.mp4",
       "poster": "/tinge/casos-web/wbtv-hub-logos.jpg",
       "cliente": "Warner TV Brand Hub",
       "t": "Vista previa de las versiones del logo",
