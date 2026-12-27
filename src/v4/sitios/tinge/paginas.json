@@ -48,8 +48,7 @@
     "media": "/tinge/servicios/estrategia-de-marca-reto.jpg",
     "poster": "",
     "capas": {
-     "fondo": "/tinge/servicios/estrategia-reto-p2.jpg",
-     "recorte": "/tinge/servicios/estrategia-reto-p2-recorte.webp",
+     "fondo": "/tinge/servicios/estrategia-reto-v3.jpg",
      "arriba": "Better",
      "abajo": "thinking."
     }
@@ -156,7 +155,7 @@
     "bruma": true,
     "der": false,
     "pos": "100% 50%",
-    "fondo": "/tinge/servicios/branding-banner-v7.jpg",
+    "fondo": "/tinge/servicios/branding-banner-v8.jpg",
     "fondoPoster": "/tinge/casos-web/performance-lab-logo.jpg"
    },
    {
@@ -1049,8 +1048,7 @@
     "media": "/media/wf-b5b2e6bcd51f.png",
     "poster": "/media/wf-b5b2e6bcd51f.png",
     "capas": {
-     "fondo": "/tinge/servicios/campanas-reto-v2.jpg",
-     "recorte": "/tinge/servicios/campanas-reto-v2-recorte.webp",
+     "fondo": "/tinge/servicios/campanas-reto-v3.jpg",
      "arriba": "Better",
      "abajo": "launch."
     }
@@ -1810,7 +1808,7 @@
     "bruma": true,
     "der": false,
     "pos": "100% 50%",
-    "fondo": "/tinge/servicios/webs-banner-v2.jpg",
+    "fondo": "/tinge/servicios/webs-banner-v3.jpg",
     "fondoPoster": "/tinge/casos-web/bnutrition-cover.jpg"
    },
    {
@@ -2823,12 +2821,9 @@
     "solucion": "Usamos la IA para multiplicar lo que tu marca ya tiene. La idea, la dirección y la revisión de cada resultado quedan en manos de nuestro equipo.",
     "modelo": "Los packs de video ya incluyen piezas en motion e IA.",
     "capas": {
-     "fondo": "/tinge/soluciones/ia-reto-v1.jpg",
-     "recorte": "/tinge/soluciones/ia-reto-v1-recorte.webp",
+     "fondo": "/tinge/soluciones/ia-reto-v2.jpg",
      "arriba": "Better",
-     "abajo": "craft.",
-     "escala": 1.4,
-     "origen": "10% 0%"
+     "abajo": "craft."
     }
    },
    {

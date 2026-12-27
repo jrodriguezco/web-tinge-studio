@@ -1134,3 +1134,4 @@
   .so .sv-portada--der .sv-portada__fondo { width: calc(100% - 2 * var(--lado)); margin: 16px auto 0; border-radius: 16px; -webkit-mask-image: none; mask-image: none; }
   .so .sv-portada--der .sv-portada__fondo[style*="contain"] { width: min(calc(100% - 2 * var(--lado)), calc(420px * var(--p, 1.7778))); height: auto; aspect-ratio: var(--p, 1.7778); }
 }
+@media (max-width: 760px) { .so .sv-portada img.sv-portada__fondo[src*="branding-banner-v8"] { object-position: 94% 50%; } }

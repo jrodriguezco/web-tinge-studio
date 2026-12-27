@@ -97,7 +97,7 @@ export function SoReto({ b }) {
             <img src={b.capas.fondo} alt="" loading="lazy" />
             <span className="so-capas__t so-capas__t--a">{b.capas.arriba}</span>
             <span className="so-capas__t so-capas__t--b">{b.capas.abajo}</span>
-            <img className="so-capas__recorte" src={b.capas.recorte} alt="" loading="lazy" />
+            {b.capas.recorte && <img className="so-capas__recorte" src={b.capas.recorte} alt="" loading="lazy" />}
             <img className="so-capas__logo" src="/tinge/logo-blanco.svg" alt="TINGE" />
           </div>
         ) : b.media && <div className="so-reto__media">{vid(b.media) ? <video src={b.media} poster={b.poster} autoPlay muted loop playsInline /> : <img src={b.media} alt="" loading="lazy" />}</div>}
